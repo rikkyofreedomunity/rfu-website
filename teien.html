@@ -1,1 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PHOTOS | RIKKYO FREEDOM UNITY</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .photo-archive {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 24px 80px;
+      color: #f4f4f0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .photo-heading { margin-bottom: 32px; }
+    .photo-eyebrow {
+      color: #aaa;
+      font-size: 11px;
+      letter-spacing: .16em;
+      margin-bottom: 14px;
+    }
+    .photo-heading h1 {
+      font-size: clamp(40px, 7vw, 76px);
+      font-weight: 500;
+      margin: 0;
+    }
+    .photo-date {
+      margin-top: 14px;
+      font-size: 14px;
+      letter-spacing: .15em;
+      color: #aaa;
+    }
+    .photo-intro {
+      color: #aaa;
+      font-size: 12px;
+      line-height: 1.9;
+      margin-top: 20px;
+    }
+    .photo-list {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .photo-item { margin: 0; width: 100%; }
+    .photo-item img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .photo-item figcaption {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 8px;
+      color: #aaa;
+      font-size: 10px;
+      letter-spacing: .1em;
+    }
+    @media (max-width: 600px) {
+      .photo-archive { padding: 36px 14px 55px; }
+      .photo-list { gap: 26px; }
+    }
+    /* UNIFORM PHOTO GRID */
+.photo-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  width: 100%;
+}
 
+.photo-item {
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.photo-item img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.photo-item figcaption {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .photo-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px;
+  }
+
+  .photo-item img {
+    height: 180px;
+  }
+}
+    /* PHOTO LAYOUT */
+.photo-list {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 3px;
+  width: 100%;
+}
+
+.photo-item {
+  grid-column: span 2;
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.photo-item img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* 1 LARGE HERO PHOTO */
+.photo-item:nth-child(1) {
+  grid-column: 1 / -1;
+}
+
+.photo-item:nth-child(1) img {
+  height: auto;
+  max-height: 620px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* 2 MEDIUM PHOTOS */
+.photo-item:nth-child(2),
+.photo-item:nth-child(3) {
+  grid-column: span 3;
+}
+
+.photo-item:nth-child(2) img,
+.photo-item:nth-child(3) img {
+  height: 320px;
+}
+
+/* REMAINING SMALL GRID */
+.photo-item:nth-child(n+4) {
+  grid-column: span 2;
+}
+
+.photo-item figcaption {
+  display: none;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .photo-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px;
+  }
+
+  .photo-item:nth-child(1) {
+    grid-column: 1 / -1;
+  }
+
+  .photo-item:nth-child(1) img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .photo-item:nth-child(2),
+  .photo-item:nth-child(3) {
+    grid-column: span 1;
+  }
+
+  .photo-item:nth-child(2) img,
+  .photo-item:nth-child(3) img {
+    height: 200px;
+  }
+
+  .photo-item:nth-child(n+4) {
+    grid-column: span 1;
+  }
+
+  .photo-item:nth-child(n+4) img {
+    height: 160px;
+  }
+}
+  </style>
+</head>
+<body>
+  <a class="top-button" href="index.html">TOP ↑</a>
+  <header class="site-header">
+    <div class="rfu-mark">R.F.U.</div>
+  </header>
+  <main class="photo-archive">
+    <div class="photo-heading">
+      <div class="photo-eyebrow">R.F.U. / PHOTO ARCHIVE</div>
+      <h1>LIVE PHOTO</h1>
+      <div class="photo-date">2026.11.24,25</div>
+      <p class="photo-intro">定演<br>Thank you for coming.</p>
+    </div>
+    <div class="photo-list">
+      <figure class="photo-item"><img src="LINE_ALBUM_2026 定演(2)_261130_1.jpg" alt="ライブ写真 1"><figcaption><span>01 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_2026 定演(2)_261130_10.jpg" alt="ライブ写真 7"><figcaption><span>07 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_2026 定演(2)_261130_" alt="ライブ写真 3"><figcaption><span>03 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_5.jpg" alt="ライブ写真 4"><figcaption><span>04 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_14.jpg" alt="ライブ写真 5"><figcaption><span>05 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_1.jpg" alt="ライブ写真 6"><figcaption><span>06 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_2.jpg" alt="ライブ写真 2"><figcaption><span>02 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_4.jpg" alt="ライブ写真 8"><figcaption><span>08 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_11.jpg" alt="ライブ写真 9"><figcaption><span>09 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_6.jpg" alt="ライブ写真 10"><figcaption><span>10 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_15.jpg" alt="ライブ写真 11"><figcaption><span>11 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_3.jpg" alt="ライブ写真 12"><figcaption><span>12 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_10.jpg" alt="ライブ写真 13"><figcaption><span>13 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_8.jpg" alt="ライブ写真 14"><figcaption><span>14 </span><span>2026.10.09</span></figcaption></figure>
+      <figure class="photo-item"><img src="LINE_ALBUM_秋コン_261010_13.jpg" alt="ライブ写真 15"><figcaption><span>15 </span><span>2026.10.09</span></figcaption></figure>
+    </div>
+  </main>
+</body>
+</html>
